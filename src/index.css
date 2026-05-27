@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0A0A0F;
+  font-family: 'Rajdhani', sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4A90D9;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6BB5FF;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-rajdhani {
+  font-family: 'Rajdhani', sans-serif;
+}
+
+.font-orbitron {
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Clock face glow */
+@keyframes clockGlow {
+  0%, 100% { box-shadow: 0 0 30px rgba(74, 144, 217, 0.3), 0 0 60px rgba(74, 144, 217, 0.1); }
+  50% { box-shadow: 0 0 50px rgba(74, 144, 217, 0.5), 0 0 100px rgba(74, 144, 217, 0.2); }
+}
+
+.animate-clock-glow {
+  animation: clockGlow 3s ease-in-out infinite;
+}
+
+/* Smoke/cloud texture */
+.smoke-bg {
+  background-image: 
+    radial-gradient(ellipse at 30% 50%, rgba(74, 144, 217, 0.05) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 30%, rgba(74, 144, 217, 0.03) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 80%, rgba(74, 144, 217, 0.04) 0%, transparent 50%);
+}
+
+/* Strike animation */
+@keyframes strikeIn {
+  from { transform: translateX(-100px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.animate-strike {
+  animation: strikeIn 0.6s ease-out forwards;
+}
